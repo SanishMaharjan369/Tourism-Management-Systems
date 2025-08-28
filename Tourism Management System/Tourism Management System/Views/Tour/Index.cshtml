@@ -1,0 +1,26 @@
+﻿
+@model List<Tourism_Management_System.Models.TourPackage>
+@{
+    ViewBag.Title = "Available Tours"; // Set the title for the page
+}
+@if (Model != null && Model.Any())
+{
+    <h2>Available Tours</h2>
+    <table>
+        <tr>
+            <th>Tour Name</th>
+            <th>Description</th>
+            <th>Price</th>
+            <th>Duration (Days)</th>
+        </tr>
+        @foreach (var tour in Model)                 // Iterate over the model
+        {
+            <tr>
+                <td>@tour.TourName</td> // Display Tour Name
+                <td>@tour.Description</td> // Display Description
+                <td>@tour.Price.ToString("C")</td> // Display Price formatted as currency
+                <td>@tour.Duration</td> // Display Duration
+            </tr>
+        }
+    </table>
+    }

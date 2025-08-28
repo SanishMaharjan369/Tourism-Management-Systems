@@ -1,0 +1,19 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+@model List<Tourism_Management_System.Models.GroupMember>
+
+<h2>Group Details</h2>
+<table>
+    <tr>
+        <th>Student ID</th>
+        <th>Full Name</th>
+    </tr>
+    @foreach (var member in Model)
+    {
+        <tr>
+            <td>@member.StudentID</td>
+            <td>@member.FullName</td>
+        </tr>
+    }
+</table>   

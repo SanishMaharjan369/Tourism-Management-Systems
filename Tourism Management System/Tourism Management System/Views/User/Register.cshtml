@@ -1,0 +1,31 @@
+﻿
+
+@model Tourism_Management_System.Models.User
+
+@{
+    ViewBag.Title = "User  Registration"; // title for the page
+}
+
+<h2>User Registration</h2>
+<form asp-action="Register" method="post">
+    <div>
+        <label>Name:</label>
+        <input type="text" asp-for="Name" required />
+    </div>
+    <div>
+        <label>Email:</label>
+        <input type="email" asp-for="Email" required />
+    </div>
+    <div>
+        <label>Password:</label>
+        <input type="password" asp-for="Password" required />
+    </div>
+    <div>
+        <label>User Type:</label>
+        <select asp-for="User Type">
+            <option value="Agency">Agency</option>
+            <option value="Tourist">Tourist</option>
+        </select>
+    </div>
+    <button type="submit">Register</button>
+</form>
